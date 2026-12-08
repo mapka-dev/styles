@@ -22,10 +22,10 @@
     "maputnik/*"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2.6.10",
     "@chyzwar/biome-config": "^0.4.4",
-    "@maplibre/maplibre-gl-style-spec": "^26.8.0",
-    "@types/node": "^26.6.6"
+    "@maplibre/maplibre-gl-style-spec": "^27.1.0",
+    "@types/node": "^26.6.11"
   },
   "packageManager": "yarn@4.18.1"
 }
