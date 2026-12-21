@@ -186,9 +186,9 @@
     },
     "natural_earth_shaded_relief": {
       "maxzoom": 5,
-      "tileSize": 256,
+      "tileSize": 512,
       "tiles": [
-        "https://api.dev.mapka.dev/v1/naturalearth/datasets/ne_shaded_relief/tilesets/v3_10m_hr_lc_sr_w/{z}/{x}/{y}.png?apiKey=pb-vR8hLiUEfmI29tNYy04npD3FDocrH2Wx"
+        "https://api.mapka.localhost/v1/mapka/tilesets/natural-earth-relief/{z}/{x}/{y}.png"
       ],
       "type": "raster"
     }
