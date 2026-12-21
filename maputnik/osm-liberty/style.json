@@ -186,7 +186,7 @@
     },
     "natural_earth_shaded_relief": {
       "maxzoom": 5,
-      "tileSize": 256,
+      "tileSize": 512,
       "tiles": [
         "https://api.mapka.localhost/v1/mapka/tilesets/natural-earth-relief/{z}/{x}/{y}.png"
       ],
