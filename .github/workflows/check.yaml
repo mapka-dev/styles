@@ -37,4 +37,4 @@ jobs:
       run: yarn install --immutable
 
     - name: Lint and format check
-      run: yarn biome ci .
+      run: yarn lint
