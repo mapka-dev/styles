@@ -6,12 +6,12 @@ if (existsSync(".env")) {
   loadEnvFile();
 }
 
-const mapConfig = JSON.parse(readFileSync("map.json", "utf8"));
-const styleConfig: StyleSpecification = JSON.parse(readFileSync("style.json", "utf8"));
+const { key } = JSON.parse(readFileSync("map.json", "utf8")) as { key: string };
+const styleConfig = JSON.parse(readFileSync("style.json", "utf8")) as StyleSpecification;
 
-const { key } = mapConfig;
-
+// oxlint-disable-next-line typescript/prefer-nullish-coalescing -- .env.example leaves it empty, which means unset
 const MAPKA_API_URL = process.env.MAPKA_API_URL || "https://api.mapka.dev";
+// oxlint-disable-next-line typescript/prefer-nullish-coalescing -- .env.example leaves it empty, which means unset
 const MAPKA_ACCOUNT_NAME = process.env.MAPKA_ACCOUNT_NAME || "default";
 
 styleConfig.glyphs = `${MAPKA_API_URL}/v1/${MAPKA_ACCOUNT_NAME}/fonts/{fontstack}/{range}.pbf`;

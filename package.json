@@ -11,8 +11,8 @@
     "validate": "./bin/validate.ts"
   },
   "scripts": {
-    "lint": "biome lint --write .",
-    "check": "biome check --write ."
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix"
   },
   "type": "module",
   "license": "UNLICENSED",
@@ -22,10 +22,11 @@
     "maputnik/*"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
-    "@chyzwar/biome-config": "^0.4.4",
+    "@chyzwar/oxlint-config": "^0.3.0",
     "@maplibre/maplibre-gl-style-spec": "^27.1.0",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000"
   },
   "packageManager": "yarn@4.18.1"
 }
