@@ -11,6 +11,7 @@ const errors = validateStyleMin(parsed);
 if (errors.length > 0) {
   console.error(errors);
   process.exit(1);
-} else {
+}
+else {
   console.log("Style is valid!");
 }
