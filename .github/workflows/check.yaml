@@ -36,5 +36,11 @@ jobs:
     - name: Install 
       run: yarn install --immutable
 
-    - name: Lint and format check
+    - name: Lint & format (oxlint)
       run: yarn lint
+
+    - name: Validate styles
+      run: |
+        for style in maputnik/osm-liberty openmaptiles/*/; do
+          (cd "$style" && yarn validate)
+        done
